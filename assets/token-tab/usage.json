@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T08:03:03.752018+00:00",
+  "generated_at": "2026-11-30T14:00:19.368731+00:00",
   "period": {
     "days": 30,
     "start": "2026-11-01",
@@ -10,32 +10,32 @@
   },
   "coverage": "Selected local coding-tool logs; not account-wide usage or a bill.",
   "totals": {
-    "input_tokens": 588897244,
-    "output_tokens": 3006239,
-    "total_tokens": 591903483,
-    "cached_input_tokens": 570165120,
-    "fresh_input_tokens": 18732124
+    "input_tokens": 638056502,
+    "output_tokens": 3071876,
+    "total_tokens": 641128378,
+    "cached_input_tokens": 618461056,
+    "fresh_input_tokens": 19595446
   },
   "tools": [
     {
       "tool": "codex",
       "label": "Codex",
-      "input_tokens": 450274202,
-      "output_tokens": 801160,
-      "cached_input_tokens": 442278272,
-      "total_tokens": 451075362,
-      "usage_updates": 2224,
-      "last_activity": "2026-11-27T12:18:47.426000+00:00"
+      "input_tokens": 498689169,
+      "output_tokens": 851458,
+      "cached_input_tokens": 490128768,
+      "total_tokens": 499540627,
+      "usage_updates": 2419,
+      "last_activity": "2026-11-30T13:30:33.786000+00:00"
     },
     {
       "tool": "qwen",
       "label": "Qwen Code",
-      "input_tokens": 138623042,
-      "output_tokens": 2205079,
-      "cached_input_tokens": 127886848,
-      "total_tokens": 140828121,
-      "usage_updates": 1820,
-      "last_activity": "2026-11-27T13:24:07.733000+00:00"
+      "input_tokens": 139367333,
+      "output_tokens": 2220418,
+      "cached_input_tokens": 128332288,
+      "total_tokens": 141587751,
+      "usage_updates": 1840,
+      "last_activity": "2026-11-30T12:13:21.239000+00:00"
     }
   ],
   "daily": [
@@ -157,7 +157,7 @@
     },
     {
       "date": "2026-11-30",
-      "total_tokens": 0
+      "total_tokens": 49224895
     }
   ]
 }
