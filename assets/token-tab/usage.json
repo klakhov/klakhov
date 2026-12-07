@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T14:00:19.273124+00:00",
+  "generated_at": "2026-12-07T07:12:41.109949+00:00",
   "period": {
     "days": 30,
-    "start": "2026-11-05",
-    "end": "2026-12-04",
+    "start": "2026-11-08",
+    "end": "2026-12-07",
     "timezone": "Europe/Moscow",
     "includes_today": true
   },
   "coverage": "Selected local coding-tool logs; not account-wide usage or a bill.",
   "totals": {
-    "input_tokens": 754607264,
-    "output_tokens": 3350944,
-    "total_tokens": 757958208,
-    "cached_input_tokens": 731777536,
-    "fresh_input_tokens": 22829728
+    "input_tokens": 671560567,
+    "output_tokens": 3226892,
+    "total_tokens": 674787459,
+    "cached_input_tokens": 649774208,
+    "fresh_input_tokens": 21786359
   },
   "tools": [
     {
       "tool": "codex",
       "label": "Codex",
-      "input_tokens": 601211112,
-      "output_tokens": 1006895,
-      "cached_input_tokens": 591495168,
-      "total_tokens": 602218007,
-      "usage_updates": 2949,
+      "input_tokens": 518164415,
+      "output_tokens": 882843,
+      "cached_input_tokens": 509491840,
+      "total_tokens": 519047258,
+      "usage_updates": 2502,
       "last_activity": "2026-12-04T12:59:52.499000+00:00"
     },
     {
@@ -39,18 +39,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-05",
-      "total_tokens": 0
-    },
-    {
-      "date": "2026-11-06",
-      "total_tokens": 83170749
-    },
-    {
-      "date": "2026-11-07",
-      "total_tokens": 0
-    },
     {
       "date": "2026-11-08",
       "total_tokens": 52560158
@@ -158,6 +146,18 @@
     {
       "date": "2026-12-04",
       "total_tokens": 12895187
+    },
+    {
+      "date": "2026-12-05",
+      "total_tokens": 0
+    },
+    {
+      "date": "2026-12-06",
+      "total_tokens": 0
+    },
+    {
+      "date": "2026-12-07",
+      "total_tokens": 0
     }
   ]
 }
