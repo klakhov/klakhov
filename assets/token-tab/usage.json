@@ -1,48 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T14:00:19.941805+00:00",
+  "generated_at": "2026-12-09T14:00:11.603651+00:00",
   "period": {
     "days": 30,
-    "start": "2026-11-09",
-    "end": "2026-12-08",
+    "start": "2026-11-10",
+    "end": "2026-12-09",
     "timezone": "Europe/Moscow",
     "includes_today": true
   },
   "coverage": "Selected local coding-tool logs; not account-wide usage or a bill.",
   "totals": {
-    "input_tokens": 691978748,
-    "output_tokens": 2802971,
-    "total_tokens": 694781719,
-    "cached_input_tokens": 671007104,
-    "fresh_input_tokens": 20971644
+    "input_tokens": 745036530,
+    "output_tokens": 2859338,
+    "total_tokens": 747895868,
+    "cached_input_tokens": 722911488,
+    "fresh_input_tokens": 22125042
   },
   "tools": [
     {
       "tool": "codex",
       "label": "Codex",
-      "input_tokens": 559675297,
-      "output_tokens": 932258,
-      "cached_input_tokens": 550503424,
-      "total_tokens": 560607555,
-      "usage_updates": 2758,
-      "last_activity": "2026-12-08T13:19:41.946000+00:00"
+      "input_tokens": 613300909,
+      "output_tokens": 990754,
+      "cached_input_tokens": 602829312,
+      "total_tokens": 614291663,
+      "usage_updates": 2924,
+      "last_activity": "2026-12-09T13:56:25.193000+00:00"
     },
     {
       "tool": "qwen",
       "label": "Qwen Code",
-      "input_tokens": 132303451,
-      "output_tokens": 1870713,
-      "cached_input_tokens": 120503680,
-      "total_tokens": 134174164,
-      "usage_updates": 1681,
+      "input_tokens": 131735621,
+      "output_tokens": 1868584,
+      "cached_input_tokens": 120082176,
+      "total_tokens": 133604205,
+      "usage_updates": 1676,
       "last_activity": "2026-12-04T12:15:55.057000+00:00"
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-09",
-      "total_tokens": 569959
-    },
     {
       "date": "2026-11-10",
       "total_tokens": 50315315
@@ -157,7 +153,11 @@
     },
     {
       "date": "2026-12-08",
-      "total_tokens": 8540833
+      "total_tokens": 26910988
+    },
+    {
+      "date": "2026-12-09",
+      "total_tokens": 35313953
     }
   ]
 }
