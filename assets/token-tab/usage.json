@@ -1,56 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T14:00:19.546620+00:00",
+  "generated_at": "2026-12-14T06:18:48.551749+00:00",
   "period": {
     "days": 30,
-    "start": "2026-11-12",
-    "end": "2026-12-11",
+    "start": "2026-11-15",
+    "end": "2026-12-14",
     "timezone": "Europe/Moscow",
     "includes_today": true
   },
   "coverage": "Selected local coding-tool logs; not account-wide usage or a bill.",
   "totals": {
-    "input_tokens": 696663406,
-    "output_tokens": 2634688,
-    "total_tokens": 699298094,
-    "cached_input_tokens": 675951616,
-    "fresh_input_tokens": 20711790
+    "input_tokens": 668245634,
+    "output_tokens": 2536941,
+    "total_tokens": 670782575,
+    "cached_input_tokens": 648107904,
+    "fresh_input_tokens": 20137730
   },
   "tools": [
     {
       "tool": "codex",
       "label": "Codex",
-      "input_tokens": 592793030,
-      "output_tokens": 932672,
-      "cached_input_tokens": 582751616,
-      "total_tokens": 593725702,
-      "usage_updates": 2862,
-      "last_activity": "2026-12-11T13:55:24.393000+00:00"
+      "input_tokens": 564858394,
+      "output_tokens": 847134,
+      "cached_input_tokens": 555321088,
+      "total_tokens": 565705528,
+      "usage_updates": 2680,
+      "last_activity": "2026-12-11T14:23:49.691000+00:00"
     },
     {
       "tool": "qwen",
       "label": "Qwen Code",
-      "input_tokens": 103870376,
-      "output_tokens": 1702016,
-      "cached_input_tokens": 93200000,
-      "total_tokens": 105572392,
-      "usage_updates": 1501,
+      "input_tokens": 103387240,
+      "output_tokens": 1689807,
+      "cached_input_tokens": 92786816,
+      "total_tokens": 105077047,
+      "usage_updates": 1486,
       "last_activity": "2026-12-04T12:15:55.057000+00:00"
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-12",
-      "total_tokens": 1293248
-    },
-    {
-      "date": "2026-11-13",
-      "total_tokens": 26204608
-    },
-    {
-      "date": "2026-11-14",
-      "total_tokens": 8454093
-    },
     {
       "date": "2026-11-15",
       "total_tokens": 0
@@ -157,7 +145,19 @@
     },
     {
       "date": "2026-12-11",
-      "total_tokens": 1717541
+      "total_tokens": 9153971
+    },
+    {
+      "date": "2026-12-12",
+      "total_tokens": 0
+    },
+    {
+      "date": "2026-12-13",
+      "total_tokens": 0
+    },
+    {
+      "date": "2026-12-14",
+      "total_tokens": 0
     }
   ]
 }
