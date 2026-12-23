@@ -1,48 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T14:00:25.737795+00:00",
+  "generated_at": "2026-12-23T14:00:14.515079+00:00",
   "period": {
     "days": 30,
-    "start": "2026-11-23",
-    "end": "2026-12-22",
+    "start": "2026-11-24",
+    "end": "2026-12-23",
     "timezone": "Europe/Moscow",
     "includes_today": true
   },
   "coverage": "Selected local coding-tool logs; not account-wide usage or a bill.",
   "totals": {
-    "input_tokens": 686357203,
-    "output_tokens": 1432073,
-    "total_tokens": 687789276,
-    "cached_input_tokens": 671991871,
-    "fresh_input_tokens": 14365332
+    "input_tokens": 592826743,
+    "output_tokens": 1233678,
+    "total_tokens": 594060421,
+    "cached_input_tokens": 579784895,
+    "fresh_input_tokens": 13041848
   },
   "tools": [
     {
       "tool": "codex",
       "label": "Codex",
-      "input_tokens": 652836775,
-      "output_tokens": 964701,
-      "cached_input_tokens": 643269311,
-      "total_tokens": 653801476,
-      "usage_updates": 2935,
+      "input_tokens": 565323320,
+      "output_tokens": 864024,
+      "cached_input_tokens": 556807487,
+      "total_tokens": 566187344,
+      "usage_updates": 2603,
       "last_activity": "2026-12-22T12:27:49.080000+00:00"
     },
     {
       "tool": "qwen",
       "label": "Qwen Code",
-      "input_tokens": 33520428,
-      "output_tokens": 467372,
-      "cached_input_tokens": 28722560,
-      "total_tokens": 33987800,
-      "usage_updates": 517,
+      "input_tokens": 27503423,
+      "output_tokens": 369654,
+      "cached_input_tokens": 22977408,
+      "total_tokens": 27873077,
+      "usage_updates": 427,
       "last_activity": "2026-12-04T12:15:55.057000+00:00"
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-23",
-      "total_tokens": 93728855
-    },
     {
       "date": "2026-11-24",
       "total_tokens": 31308146
@@ -158,6 +154,10 @@
     {
       "date": "2026-12-22",
       "total_tokens": 25399590
+    },
+    {
+      "date": "2026-12-23",
+      "total_tokens": 0
     }
   ]
 }
