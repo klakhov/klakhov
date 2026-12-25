@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:00:14.125081+00:00",
+  "generated_at": "2026-12-25T14:00:07.991953+00:00",
   "period": {
     "days": 30,
-    "start": "2026-11-25",
-    "end": "2026-12-24",
+    "start": "2026-11-26",
+    "end": "2026-12-25",
     "timezone": "Europe/Moscow",
     "includes_today": true
   },
@@ -39,10 +39,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-25",
-      "total_tokens": 0
-    },
     {
       "date": "2026-11-26",
       "total_tokens": 17909379
@@ -157,6 +153,10 @@
     },
     {
       "date": "2026-12-24",
+      "total_tokens": 0
+    },
+    {
+      "date": "2026-12-25",
       "total_tokens": 0
     }
   ]
